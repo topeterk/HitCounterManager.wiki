@@ -1,5 +1,3 @@
-# GUI of HitCounterManager
-
 ## Main window:
 ![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.1.0.0_MainWindow.png)
 ##Settings window: 
