@@ -1,4 +1,8 @@
-#Front-End images
+#Videos
+
+A SneakPeek/HowToVideo can be found on YouTube ([here] (https://www.youtube.com/watch?v=aa4nRtGxnvE))
+
+#Pictures
 
 ##Main window:
 ![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.1.0.0_MainWindow.png)
