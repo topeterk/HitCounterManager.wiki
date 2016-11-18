@@ -1,0 +1,9 @@
+#Application Images
+
+##Main window:
+
+![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.1.0.0_MainWindow.png)
+
+##Settings window:
+
+![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.3.0.0_WindowSettings.png)

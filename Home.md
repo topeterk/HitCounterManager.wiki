@@ -1,28 +1,15 @@
-#Front-End images
+#Hit Counter Manager Wiki
 
-##Main window:
-![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.1.0.0_MainWindow.png)
-##Settings window: 
-![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.3.0.0_WindowSettings.png)
+## Pictures of the application
 
-***
+Find them here: [Application Images](Application-Images).
 
-##Numeric hit counter:
-###Standalone:
-![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.1.0.0_Sample_Web_Numeric.png)
-###OBS:
+## Pictures of output modules
+
+There are different types of graphical representation of the hit counter.  
+The available outputs which come with the application can be found here: [Output Modules](Output-Modules).
+
+## Result example (Stream screenshot):
+
+In the end you should be able to use it in your stream, as you can see here:  
 ![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.1.0.0_Sample_OBS_Numeric.png)
-
-***
-
-##Yes/No hit counter:
-###Standalone:
-![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.2.0.0_Sample_Web_YesNo.png)
-###OBS:
-![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.1.0.0_Sample_OBS_YesNo.png)
-
-***
-
-##No death counter:
-###Standalone:
-![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.2.0.0_Sample_Web_NoDeath.png)
