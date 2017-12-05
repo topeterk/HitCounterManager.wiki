@@ -1,4 +1,4 @@
-#Hit Counter Manager Wiki
+# Hit Counter Manager Wiki
 
 ## Pictures of the application
 
