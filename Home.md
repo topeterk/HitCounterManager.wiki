@@ -4,10 +4,10 @@
 
 Find them here: [Application Images](Application-Images).
 
-## Pictures of output modules
+## Pictures of the pre-defined designs
 
-There are different types of graphical representation of the hit counter.  
-The available outputs which come with the application can be found here: [Output Modules](Output-Modules).
+There are different types of designs for the hit counter.  
+The available designs which come with the application can be found here: [Designs](Designs).
 
 ## Result example (Stream screenshot):
 

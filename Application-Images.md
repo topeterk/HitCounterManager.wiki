@@ -2,7 +2,7 @@
 
 ## Main window:
 
-![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.8.0.0_MainWindow.png)
+![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.9.0.0_MainWindow.png)
 
 ## Settings window:
 
