@@ -9,7 +9,7 @@
 ![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.9.0.0_Sample_Web_PBSplitsCombined.png)
 
 ## YesNo (Transparent/Black/Pink):
-![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.9.0.0_Sample_Web_NoDeathCombined.png)
+![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.9.0.0_Sample_Web_YesNoCombined.png)
 
 ## NoDeath (Transparent/Black/Pink):
-![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.9.0.0_Sample_Web_YesNoCombined.png)
+![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.9.0.0_Sample_Web_NoDeathCombined.png)
