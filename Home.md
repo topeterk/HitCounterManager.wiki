@@ -14,4 +14,4 @@ The available designs which come with the application can be found here: [Design
 In the end you should be able to use it in your stream, as you can see here:  
 ![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.1.0.0_Sample_OBS_Numeric.png)  
 or here:  
-![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.14.0.0_Sample_SLOBS_Numeric-TheSurge-CssTransformed)  
+![image](https://github.com/topeterk/HitCounterManager/wiki/Images/v1.14.0.0_Sample_SLOBS_Numeric-TheSurge-CssTransformed.png)  
