@@ -33,8 +33,9 @@ There are two screenshots how it can look like. The first one as usual and the s
 All the images in the animation can be found as static images below.  
 > Note: The __pink background__ was inserted for __illustration of alpha channel__ and is transparent in the actual design!
 
-<p align="center"><a href="https://github.com/topeterk/HitCounterManager/wiki/Images/v1.17.0.0_Sample_Web.gif"><img src="https://github.com/topeterk/HitCounterManager/wiki/Images/v1.17.0.0_Sample_Web.gif" alt="Designs animation" width="700px"/></a></p>
+<p align="center"><a href="https://github.com/topeterk/HitCounterManager/wiki/Images/v1.17.0.0_Sample_Web.gif"><img src="https://github.com/topeterk/HitCounterManager/wiki/Images/v1.17.0.0_Sample_Web.gif" alt="Designs animation"/></a></p>
 
+Static images with different configurations:  
 <p align="center"><img src="https://github.com/topeterk/HitCounterManager/wiki/Images/v1.17.0.0_Sample_Web_NumericNonTransparent.png" alt="Design illustration"/></p>  
 <p align="center"><img src="https://github.com/topeterk/HitCounterManager/wiki/Images/v1.17.0.0_Sample_Web_NumericNonTransparentShort.png" alt="Design illustration"/></p>  
 <p align="center"><img src="https://github.com/topeterk/HitCounterManager/wiki/Images/v1.17.0.0_Sample_Web_SplitHits.png" alt="Design illustration"/></p>  
