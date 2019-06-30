@@ -6,7 +6,7 @@ For the Dark Souls games known as **trilogy run**.
 This feature will remember the outcome of the previous runs and will show an additional split on the next runs (with the sum of all previous hits and PB).
 
 Jump directly to..
-* [Back](../)
+* Back [Home](Home)
 * [How To](#How-to)
 * [Resetting a profile within a succession](#Resetting-a-profile-within-a-succession).
 * Modifying [succession split name](#Succession-split-name)
