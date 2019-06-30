@@ -4,6 +4,7 @@ Jump directly to..
 * screenshots of [Examples](#Examples)
 * screenshots of the [Application](#Application-Images).
 * illustrations of some possible [Designs](#Designs)
+* [Succession](../Succession) Guide
 
 # Examples:
 
