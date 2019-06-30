@@ -1,11 +1,17 @@
-# How To: Succession
+# Succession Guide
 
 A succession is a series of games (profiles) that are meant to be played in a continuous row.
 For the Dark Souls games known as **trilogy run**.
 
 This feature will remember the outcome of the previous runs and will show an additional split on the next runs (with the sum of all previous hits and PB).
 
-## Guide (How to):
+Jump directly to..
+* [Back](../)
+* [How To](#How-to)
+* [Resetting a profile within a succession](#Resetting-a-profile-within-a-succession).
+* Modifying [succession split name](#Succession-split-name)
+
+## How to:
 
 For the following example instructions, the steps are based on dummy Dark Souls Trilogy run.  
 So, the first game will be Dark Souls 1 then we switch after this run to Dark Souls 2 and after that one to Dark Souls 3.
