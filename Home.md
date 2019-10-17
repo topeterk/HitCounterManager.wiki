@@ -2,9 +2,9 @@
 
 Jump directly to..
 * screenshots of [Examples](#Examples)
-* screenshots of the [Application](#Application-Images).
+* screenshots of the [Application](#Application-Images)
 * illustrations of some possible [Designs](#Designs)
-* [Succession](Succession) Guide
+* Succession Guide (e.g. Dark Souls Trilogy) for version [1.18](Succession_v1_18)
 
 # Examples:
 
@@ -20,14 +20,14 @@ There are two screenshots how it can look like. The first one as usual and the s
 
 ## Main window
 
-<p align="center"><img src="https://github.com/topeterk/HitCounterManager/wiki/Images/v1.18.0.0_MainWindow.png" alt="Main Window"/></p>
+<p align="center"><img src="https://github.com/topeterk/HitCounterManager/wiki/Images/v1.19.0.0_MainWindow.png" alt="Main Window"/></p>
 
 ## Settings window
 
-<p align="center"><img src="https://github.com/topeterk/HitCounterManager/wiki/Images/v1.17.0.0_WindowSettings_GlobalShortcuts.png" alt="Settings window - Global shortcuts"/></p>  
-<p align="center"><img src="https://github.com/topeterk/HitCounterManager/wiki/Images/v1.18.0.0_WindowSettings_Style.png" alt="Settings window - Style"/></p>  
-<p align="center"><img src="https://github.com/topeterk/HitCounterManager/wiki/Images/v1.18.0.0_WindowSettings_Behavior.png" alt="Settings window - Behavior"/></p>  
-<p align="center"><img src="https://github.com/topeterk/HitCounterManager/wiki/Images/v1.17.0.0_WindowSettings_Filepaths.png" alt="Settings window - Filepaths"/></p>
+<p align="center"><img src="https://github.com/topeterk/HitCounterManager/wiki/Images/v1.19.0.0_WindowSettings_GlobalShortcuts.png" alt="Settings window - Global shortcuts"/></p>  
+<p align="center"><img src="https://github.com/topeterk/HitCounterManager/wiki/Images/v1.19.0.0_WindowSettings_Style.png" alt="Settings window - Style"/></p>  
+<p align="center"><img src="https://github.com/topeterk/HitCounterManager/wiki/Images/v1.19.0.0_WindowSettings_Behavior.png" alt="Settings window - Behavior"/></p>  
+<p align="center"><img src="https://github.com/topeterk/HitCounterManager/wiki/Images/v1.19.0.0_WindowSettings_Filepaths.png" alt="Settings window - Filepaths"/></p>
 
 ## Designs
 
