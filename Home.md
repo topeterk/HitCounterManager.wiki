@@ -4,7 +4,7 @@ Jump directly to..
 * screenshots of [Examples](#Examples)
 * screenshots of the [Application](#Application-Images)
 * illustrations of some possible [Designs](#Designs)
-* Succession Guide (e.g. Dark Souls Trilogy) for version [1.18](Succession_v1_18)
+* Succession Guide (e.g. Dark Souls Trilogy) for version [1.17 and 1.18](Succession_v1_18)
 
 # Examples:
 
