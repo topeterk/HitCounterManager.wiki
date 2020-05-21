@@ -1,5 +1,7 @@
 # Hit Counter Manager Wiki
 
+[Bring me to the Setup Guide](SetupGuide)
+
 Jump directly to..
 * screenshots of [Examples](#Examples)
 * screenshots of the [Application](#Application-Images)
