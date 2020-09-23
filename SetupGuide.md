@@ -1,14 +1,20 @@
 # Hit Counter Manager - Setup Guide
 
 Here you can find all the setup instructions that I have tested and were working for me.  
-> Note: I'm working with _Chrome_, _IE11_ and _OBS Studio_ most of the time during development, therefore those should always work.
-If you have still trouble, please also have a look at the FAQ at the bottom.
+Please read them carefully and have a look at the FAQ at the bottom.  
+If you still have trouble afterwards, see (I still have issues)(#I-still-have-issues).
 
-Jump directly to..
-* [OBS Studio](#OBS-Studio)
-* [SLOBS](#Streamlabs-OBS)
-* [OBS](#Open-Broadcaster-Software)
-* [Twitch Studio](#Twitch-Studio)
+Jump directly to..  
+* [Broadcasting Software](#Broadcasting-Software)
+  * [OBS Studio](#OBS-Studio)
+  * [SLOBS](#Streamlabs-OBS)
+  * [OBS](#Open-Broadcaster-Software)
+  * [Twitch Studio](#Twitch-Studio)
+* [Customizing designs](#Customizing-designs)
+  * [Changing colors](#Changing-colors)
+  * [Changing fonts](#Changing-fonts)
+  * [Remastering whole design](#Remastering-whole-design)
+  * [Show designs in a browser](#Show-designs-in-a-browser)
 * [FAQ](#FAQ)
 
 # Broadcasting Software
@@ -68,7 +74,114 @@ Jump directly to..
 
 <p align="center"><a href="https://github.com/topeterk/HitCounterManager/wiki/Images/Setup_TwitchStudio_Beta0.89.2CANARY.png"><img src="https://github.com/topeterk/HitCounterManager/wiki/Images/Setup_TwitchStudio_Beta0.89.2CANARY.png" alt="Example" width="700px"/></a></p>  
 
+# Customizing designs
+
+Important: If you modify files and update to a new version, you should backup your designs to prevent overwriting!  
+> Note: I try to make almost all changes backward compatible that old designs will also work with newer application version,
+> therefore it should be possible to replace your old _Designs_ folder with the updated folder to keep using the old design after an update.
+
+## Changing colors
+
+The default designs' colors are all defined in the CSS file called _Designs/stylsheet.css_.  
+Look for the HEX values (e.g. _#08FF20_) or named values like _white_ and modify the values.
+
+## Changing fonts
+
+A specific font can be selected at the appearance dialog in two ways:
+* The font is already installed locally on the system
+  * **Font: (URL)** Clear the field as no external font must be loaded in this case _(Optional)_
+  * **Font name:** Enter your font family name of choice
+  * Hit **Apply**
+  > Example: _sans-serif_ or _courier_
+* The font is **not** installed locally and must be loaded from an external _@font-face_ ressource
+  * **Font: (URL)** Enter the URL to the ressource into the font URL field  
+    > See below how to get the URL
+  * **Font name:** Clear the font family name as it is detemined automatically from the given font ressource  
+    > If loading doesn't work you can try setting the family name manually here
+  * Hit **Apply**
+
+To find suitable fonts I can recommend [Google Fonts](https://fonts.google.com) which can be opened by the button next to the **Font: (URL)** field.
+Search for one of your liking and see the embedded font and/or CSS instruction as you can simply copy the URL from there into the application.  
+The URL can be taken from the **href** attribute as shown here:
+> _&lt;link href="**https://fonts.googleapis.com/css?family=Fontdiner+Swanky**" rel="stylesheet"&gt;_  
+
+## Remastering whole design
+
+**You are completely free in designing the hit counter in the way you like**.  
+To achive this, you can modify or create new custom designs.
+Simply modify or create HTML, CSS or Javascript files based on any of the pre-delivered designs.
+
+More advanced modders can replace the design as a whole and create a new method of (visual) representation.
+To do this it is also possible to modify the _HitCounter.template_ in order to generate a customized output file.
+The application is using JavaScript syntax (JSON) when writing data into the output file based on this template.
+Therefore the template has to have a line with the text **HITCOUNTER_LIST_START** which is the starting mark for the application.
+The mark with all further lines will be replaced with the JavaScript equivalent of the application's current data.
+This replacement is done until the **HITCOUNTER_LIST_END** text mark is reached.  
+> The filenames for the **Inputfile** _HitCounter.template_ and the **OutputFile** _HitCounter.html_ can be changed in the _HitCounterManagerSave.xml_.
+
+## Show designs in a browser
+
+Here you can find all the setup instructions that I have tested and were working for me.  
+> Note: I'm working with _Chrome_ and _IE11_ most of the time during development, therefore those should always work.
+
+* Most likely there is be a problem with the cross-domain security setting that can be avoided by allowing acces to local files in general:
+  * **Chrome**
+    * Start with command line option **--allow-file-access-from-files**
+    > Example: _"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --allow-file-access-from-files_
+  * **Firefox**
+    * Change the security policy in the browser settings **about:config -> security.fileuri.strict_origin_policy -> false**
+    > Note: This is a global settings, means you should enable this only for offline/trusted websites!
+  * **Internet Explorer 11**
+    * Accepting the initially blocked execution of the script should be sufficient
+  * **Edge**
+    * No issues here so far
+
 # FAQ
+
+## Cannot see anything when I open the HTML file
+
+If you use any [Broadcasting Software](#Broadcasting-Software) you should look at the respective installation guide.  
+However, you can also use a browser and follow the instructions [here](#Show-designs-in-a-browser).
+
+## What does this mean: _This is just a data file, please use an HTML file from the Designs folder!_
+
+The application stores the data at the _HitCounter.html_ but it does not contain any visuals.  
+For visualizing the Design folder holds the correct HTML files like _HitCounterGui.html_.
+
+## My hot keys are not always working
+
+There are three methods that are supported by the application, each has its pros and cons:  
+| Method                     | Fullscreen | Software generated keys | Run as administrator | Performance impact |
+| -------------------------- | ---------- | ----------------------- | -------------------- | ------------------ |
+| System hotkey registration | Poor       | Good                    | Recommended          | Minimal            |
+| Polling keyboard keys      | Good       | Poor                    | Not required         | Small              |
+| Low level keyboard hook    | Good       | Good                    | Not required         | Moderate           |
+
+Here are some more details if your are interessted in:  
+* System hotkey registration
+  * This is a _synchronous_ method as it uses the **RegisterHotKey** (Windows API)
+  * Only when Windows detects a hotkey, a notification to the application is sent, therefore the performance impact is at its minimum
+  * Downside: It may happen that an applications can "eat" the keys presses and therefore no notification will be sent
+  * Also the privilege must at least on the same level that Windows sents a notification.
+    This means that if you run the game as administration you most likely have to run the HitCounterManager as administrator, too.
+* Polling keyboard keys
+  * This is a _asynchronous_ method as it periodically checks the keyboard key presses using the **GetAsyncKeyState** (Windows API)
+  * This means the application has to check around every 20 millisecons all the relevant keys. This brings a slight performance drawback
+  * This method checks a key directly, so another application cannot interfere a hotkey detection
+  * Downside: Very short software generated hotkey events may be missed due to the polling interval.
+* Low level keyboard hook
+  * This is a _synchronous_ method as it uses the WH_KEYBOARD_LL hook via **SetWindowsHookEx** (Windows API)
+  * Downside: Windows will notify the application for every single key state change, which brings a slight performance impact.
+    But more importantly this detection is based on a global hook chain, so before the key press reaches the actual game, the key is processed by the HitCounterManager.
+    Therefore you will get an **input lag of propably a few nano seconds** (depending on the processor) for all connected **keyboards**.
+    This is why Microsoft stated that this method should be used for debugging but not for productive environments.
+  * A software generated key that is set and released at the same time (yes, at the exact same time due to message buffering) can be detected this way
+
+If you have trouble getting hotkeys working...  
+* try a different method to get the hot keys working if any of the available methods work.
+* run the HitCounterManager and your game as administrator.
+* make sure the HitCounterManager is started before you launch the game.
+If none of these suggestions work you can reach out to me, see [I still have issues](#I-still-have-issues).
 
 ## What is my design file path?
 
@@ -99,5 +212,9 @@ In case you use any other software and have trouble with the installation, let m
 If you seek help after following the guide's instructions, you can reach out to me or contact [Team Hitless at Discord](https://discord.gg/4E7cSK7).
 There are dozens of runners that - I am sure - are willing to help you.
 Happend multiple times already, so at this point to all the helpers: **Thank you all for your help, I appreciate that!**
+
+If you reach out to me, please be patient as I do this in my freetime and only when I am in the mood improving the software.
+Moreover I cannot guarantee to find a fix but I do my best.
+
   
 > Praise the sun!  :sunny: . . . :fire: . . .  :running: :dash: 
