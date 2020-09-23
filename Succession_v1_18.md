@@ -1,4 +1,7 @@
+
 # Succession Guide
+
+> Note: **This guide applies for users of the versions 1.17 and 1.18 only!**
 
 A succession is a series of games (profiles) that are meant to be played in a continuous row.
 For the Dark Souls games known as **trilogy run**.
