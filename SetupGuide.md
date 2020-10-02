@@ -203,10 +203,6 @@ The combination of **base directory** and the **design file** is the file path y
 > With my username "Peter K" using the installer's default installation path, the result would be:  
 > _C:/Users/Peter K/Documents/HitCounterManager/Designs/HitCounterGui.html_
 
-## My software is not listed
-
-In case you use any other software and have trouble with the installation, let me know and I try to figure out how to setup this software.
-
 ## I still have issues
 
 If you seek help after following the guide's instructions, you can reach out to me or contact [Team Hitless at Discord](https://discord.gg/4E7cSK7).

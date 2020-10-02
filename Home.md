@@ -5,7 +5,7 @@
 Jump directly to..
 * screenshots of [Examples](#Examples)
 * screenshots of the [Application](#Application-Images)
-* illustrations of some possible [Designs](#Designs)
+* predefined [designs](#Designs)
 * Succession Guide (e.g. Dark Souls Trilogy) for version [1.17 and 1.18](Succession_v1_18)
 
 # Examples:
@@ -37,6 +37,45 @@ All the images in the animation can be found as static images below.
 > Note: The __pink background__ was inserted for __illustration of alpha channel__ and is transparent in the actual design!
 
 <p align="center"><a href="https://github.com/topeterk/HitCounterManager/wiki/Images/v1.17.0.0_Sample_Web.gif"><img src="https://github.com/topeterk/HitCounterManager/wiki/Images/v1.17.0.0_Sample_Web.gif" alt="Designs animation"/></a></p>
+
+### Design configurations
+
+The appearance of all designs can be modified via GUI on the fly:  
+> Updates run with an interval of 1.5 seconds to spare performance
+
+* Purpose
+  
+  * Split counter _(Traditional hit counter)_
+  * Checklist _(Marking splits like on a checklist)_
+  * No death _(Track how far you get without dying)_
+  * Death counter _(Very simple death counter)_
+* Choose severity of hits _(ends up in differnt split colors)_
+  
+  * Any hit counts as a critical hit
+  * Boss hits are critical, hits on the way count normal
+  * Splits having hits less than PB count normal, otherwise critically
+* Appearance
+  
+  * Show/Hide amount of runs that has already been started
+  * Show/Hide the headline and/or footer
+  * Show/Hide the session progress icon
+  * Show/Hide progress bar
+  * Show the hits separately or as a combination of boss hits and hits on the way
+  * Show numbers or images to represent hits
+  * Show/Hide the personal best
+  * Show/Hide split/total/personal best time
+* Readability _(e.g. for lower bitrates or mobile devices)_
+  
+  * Limit the visible splits when you have lots of splits
+  * Enable/Disable transparency
+  * Enable/Disable colored split names
+  * Enable/Disable superscripted PB sum
+  * Enable/Disable roman numerals
+  * Enable/Disable highlighting of current split
+* Custom design
+  
+  * Switch to a different font
+  * Choose an alternative CSS file _(pink colored alternative available)_
 
 Static images with different configurations:  
 <p align="center"><img src="https://github.com/topeterk/HitCounterManager/wiki/Images/v1.17.0.0_Sample_Web_NumericNonTransparent.png" alt="Design illustration"/></p>  
