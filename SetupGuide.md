@@ -5,6 +5,7 @@ Please read them carefully and have a look at the FAQ at the bottom.
 If you still have trouble afterwards, see (I still have issues)(#I-still-have-issues).
 
 Jump directly to..  
+* [Home](Home)
 * [Broadcasting Software](#Broadcasting-Software)
   * [OBS Studio](#OBS-Studio)
   * [SLOBS](#Streamlabs-OBS)
@@ -182,6 +183,45 @@ If you have trouble getting hotkeys working...
 * run the HitCounterManager and your game as administrator.
 * make sure the HitCounterManager is started before you launch the game.
 If none of these suggestions work you can reach out to me, see [I still have issues](#I-still-have-issues).
+
+## Timer jumps back sometimes
+
+The actual timer runs within the application and the timer on the design is a separate timer running in parallel.
+As there is no direct connection between those timers it might look they are not in sync.
+
+Every time you count a hit, select another split or start/stop the timer at the application the data is written to an intermediate HTML file.
+Then it might take a short period of time that the new data is read by the design and starts counting from this "old" values.  
+This resulting offset is almost the same on the entire run and will not modify the final results!
+
+The following figure shows an example how the design shows values that are a little bit of but they will be correctly displayed each time the application updates the data.
+Therefore **when you end you run or stop the timer, the values will be the same on the application and the design**!
+
+<p align="center"><img src="https://github.com/topeterk/HitCounterManager/wiki/Images/TimerDiscrepancy.png" alt="Timer Discrepancy"/></p>  
+
+## What happens with the time when I reorder or add/remove splits?
+
+Each split has its own duration values, so reordering splits will not lose any data.
+The split times that are shown by the design are calculated based on the splits' durations and their current order.
+
+A new split has a duration of 0 which means inserting a new split at any position will not alter the PB time of the whole run at all.
+
+However, when you remove a split, the data is lost about this split and therefore has an impact on the run's total time!
+
+## What does the color of the time diff column mean?
+
+* Green: Better than total and split's PB time (negative value)
+* Light Red: Worse than split's PB time but still better than total PB time (negative value)
+* Red: Worse than total PB time (positiv value)
+* Orange: Also known as gold split, the best time of the split ever
+* White: There is no split PB time available
+
+## How can I reset the gold time of a split?
+
+As of now, there is no way doing this in the application directly.
+You can remove the split and re-add the split again but this also loses your PB time on that split.
+Therefore I recommend to close the application, open the _HitCounterManagerSave.xml_ and search for correct profile and split.
+In order to reset the gold time just enter the value 0 for the respective _DurationGold_ value and save the file.
+Afterwards you can start the application again.
 
 ## What is my design file path?
 
