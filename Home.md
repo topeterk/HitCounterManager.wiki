@@ -130,7 +130,7 @@ The **Features** options will change how the design present the counter:
     * PB column will be shown
   * Show difference
     * Diff column will be shown. Its value is the PB hit count subtracted by the current hit count (boss and ways hits).
-  * Show numbers, no images
+  * Show numbers, rather than images
     * Switch between the actual hit counts shown as numbers and the images (crosses and checkmarks).
 * Timer settings:
   * Show time (Current)
