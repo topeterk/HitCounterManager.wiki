@@ -97,8 +97,9 @@ A specific font can be selected at the appearance dialog in two ways:
 * The font is **not** installed locally and must be loaded from an external _@font-face_ ressource
   * **Font: (URL)** Enter the URL to the ressource into the font URL field  
     > See below how to get the URL
-  * **Font name:** Clear the font family name as it is detemined automatically from the given font ressource  
-    > If loading doesn't work you can try setting the family name manually here
+  * **Font name:** Clear the font family name as it should be determined automatically from the given font ressource.  
+    > If loading doesn't work this is most likely due to cross domain protection from the browser.
+    > But it should work when you enter the family name manually, too.
   * Hit **Apply**
 
 To find suitable fonts I can recommend [Google Fonts](https://fonts.google.com) which can be opened by the button next to the **Font: (URL)** field.
