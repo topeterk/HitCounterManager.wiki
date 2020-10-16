@@ -210,11 +210,16 @@ However, when you remove a split, the data is lost about this split and therefor
 
 ## What does the color of the time diff column mean?
 
+First of all, the shown time value is difference between the total PB time and the current total time of the respective split.
+
 * Green: Better than total and split's PB time (negative value)
 * Light Red: Worse than split's PB time but still better than total PB time (negative value)
 * Red: Worse than total PB time (positiv value)
 * Orange: Also known as gold split, the best time of the split ever
-* White: There is no split PB time available
+* White:  
+  * There is no split PB time available (dash symbol) or..
+  * Split comes after the currently active split and therefore is chronologically placed in the future.  
+    The shown time value is the difference between the split's PB time and the split's current duration _(rather than their totals)_!
 
 ## How can I reset the gold time of a split?
 
