@@ -124,8 +124,10 @@ The **Features** options will change how the design present the counter:
   * Show time (Footer)
     * An overall timer will be shown at the bottom
 * Hit settings:
-  * Show hits combined (boss and way hits)
-    * Lets you count boss hits and way hits seperately but shows them their sum at a single column.
+  * Show hits
+    * Now column will be shown _(Boss or Reset column in some configurations)_.
+  * Combine boss and way hits
+    * Lets you count boss hits and way hits seperately but shows their sum in a single column.
   * Show personal best (PB)
     * PB column will be shown
   * Show difference
