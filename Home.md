@@ -141,7 +141,7 @@ The **Features** options will change how the design present the counter:
       This allows to jump between splits in the counter without "losing" time.
   * Show time (PB)
     * The time for each split is shown when the split was finished on the PB run.
-  * Show time delta
+  * Show time (Delta)
     * Shows the difference between PB and current run. Its value is the current total time at this point subtracted by the total PB time at this point.
 
 > Note: Not all combinations are possible. If you miss anything, please let me know.
