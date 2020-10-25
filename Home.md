@@ -95,7 +95,7 @@ The **severity** options will select which colors the design will use:
     * _good_ splits have a hit count of 0
     * _neutral_ splits have at least one hit counted for the _way_ but have 0 hits for _bosses_
     * _bad_ splits have at least one hit counted for _bosses_
-* Compare with personal best (PB)
+* Compare with PB
   * Use this to keep track of PB progression (similar to speedruns)
     * _good_ splits have a hit count of 0
     * _neutral_ splits have at least one hit counted but still don't have more hits than on the PB run
