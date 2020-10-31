@@ -67,8 +67,8 @@ Jump directly to..
 * Tested with version v0.89.2: Same issue still appears, hope they eventually fix that.
   As long this issue exists I recommend to use _OSB Studio_ or _SLOBS_ instead!
 > Workaround: After launching _TwitchStudio_ the website plugin loads the hit counter correctly.
-  On any modification of the brower plugin's configuration the Javascript messed up loading the hit counter.
-  Therefore, restarting the application works for now but for me this is a no-go as the stream must be restared!
+  On any modification of the browser plugin's configuration the Javascript messed up loading the hit counter.
+  Therefore, restarting the application works for now but for me this is a no-go as the stream must be restarted!
   My recommendation if you want to use *Twitch Studio* anyways: Do not modify the layout while streaming!
 
 > Note: It was tested with some beta versions up to 0.89.2, so the instruction _may_ change in newer versions.
@@ -94,10 +94,10 @@ A specific font can be selected at the appearance dialog in two ways:
   * **Font name:** Enter your font family name of choice
   * Hit **Apply**
   > Example: _sans-serif_ or _courier_
-* The font is **not** installed locally and must be loaded from an external _@font-face_ ressource
+* The font is **not** installed locally and must be loaded from an external _@font-face_ resource
   * **Font: (URL)** Enter the URL to the ressource into the font URL field  
     > See below how to get the URL
-  * **Font name:** Clear the font family name as it should be determined automatically from the given font ressource.  
+  * **Font name:** Clear the font family name as it should be determined automatically from the given font resource.  
     > If loading doesn't work this is most likely due to cross domain protection from the browser.
     > But it should work when you enter the family name manually, too.
   * Hit **Apply**
@@ -150,7 +150,7 @@ However, you can also use a browser and follow the instructions [here](#Show-des
 The application stores the data at the _HitCounter.html_ but it does not contain any visuals.  
 For visualizing the Design folder holds the correct HTML files like _HitCounterGui.html_.
 
-## My hot keys are not always working
+## My hotkeys are not always working
 
 There are three methods that are supported by the application, each has its pros and cons:  
 | Method                     | Fullscreen | Software generated keys | Run as administrator | Performance impact |
@@ -159,23 +159,23 @@ There are three methods that are supported by the application, each has its pros
 | Polling keyboard keys      | Good       | Poor                    | Not required         | Small              |
 | Low level keyboard hook    | Good       | Good                    | Not required         | Moderate           |
 
-Here are some more details if your are interessted in:  
+Here are some more details if your are interested in:  
 * System hotkey registration
   * This is a _synchronous_ method as it uses the **RegisterHotKey** (Windows API)
   * Only when Windows detects a hotkey, a notification to the application is sent, therefore the performance impact is at its minimum
   * Downside: It may happen that an applications can "eat" the keys presses and therefore no notification will be sent
-  * Also the privilege must at least on the same level that Windows sents a notification.
+  * Also the privilege must at least on the same level that Windows sends a notification.
     This means that if you run the game as administration you most likely have to run the HitCounterManager as administrator, too.
 * Polling keyboard keys
   * This is a _asynchronous_ method as it periodically checks the keyboard key presses using the **GetAsyncKeyState** (Windows API)
-  * This means the application has to check around every 20 millisecons all the relevant keys. This brings a slight performance drawback
+  * This means the application has to check around every 20 milliseconds all the relevant keys. This brings a slight performance drawback
   * This method checks a key directly, so another application cannot interfere a hotkey detection
   * Downside: Very short software generated hotkey events may be missed due to the polling interval.
 * Low level keyboard hook
   * This is a _synchronous_ method as it uses the WH_KEYBOARD_LL hook via **SetWindowsHookEx** (Windows API)
   * Downside: Windows will notify the application for every single key state change, which brings a slight performance impact.
     But more importantly this detection is based on a global hook chain, so before the key press reaches the actual game, the key is processed by the HitCounterManager.
-    Therefore you will get an **input lag of propably a few nano seconds** (depending on the processor) for all connected **keyboards**.
+    Therefore you will get an **input lag of probably a few nano seconds** (depending on the processor) for all connected **keyboards**.
     This is why Microsoft stated that this method should be used for debugging but not for productive environments.
   * A software generated key that is set and released at the same time (yes, at the exact same time due to message buffering) can be detected this way
 
@@ -190,11 +190,11 @@ If none of these suggestions work you can reach out to me, see [I still have iss
 The actual timer runs within the application and the timer on the design is a separate timer running in parallel.
 As there is no direct connection between those timers it might look they are not in sync.
 
-Every time you count a hit, select another split or start/stop the timer at the application the data is written to an intermediate HTML file.
-Then it might take a short period of time that the new data is read by the design and starts counting from this "old" values.  
+Every time you count a hit, select another split or start/stop the timer at the application, the data is written to an intermediate HTML file.
+Then it might take a short period of time that the new data is read by the design and starts counting from those "old" values.  
 This resulting offset is almost the same on the entire run and will not modify the final results!
 
-The following figure shows an example how the design shows values that are a little bit of but they will be correctly displayed each time the application updates the data.
+The following figure shows an example, how the design shows values that are a little bit off but they will be correctly displayed each time the application updates the data.
 Therefore **when you end you run or stop the timer, the values will be the same on the application and the design**!
 
 <p align="center"><img src="https://github.com/topeterk/HitCounterManager/wiki/Images/TimerDiscrepancy.png" alt="Timer Discrepancy"/></p>  
@@ -202,19 +202,19 @@ Therefore **when you end you run or stop the timer, the values will be the same 
 ## What happens with the time when I reorder or add/remove splits?
 
 Each split has its own duration values, so reordering splits will not lose any data.
-The split times that are shown by the design are calculated based on the splits' durations and their current order.
+The split times that are shown by the design are calculated based on the splits' duration and their current order.
 
 A new split has a duration of 0 which means inserting a new split at any position will not alter the PB time of the whole run at all.
 
 However, when you remove a split, the data is lost about this split and therefore has an impact on the run's total time!
 
-## What does the color of the time diff column mean?
+## What does the color of the "Delta" column mean?
 
 First of all, the shown time value is difference between the total PB time and the current total time of the respective split.
 
 * Green: Better than total and split's PB time (negative value)
 * Light Red: Worse than split's PB time but still better than total PB time (negative value)
-* Red: Worse than total PB time (positiv value)
+* Red: Worse than total PB time (positive value)
 * Orange: Also known as gold split, the best time of the split ever
 * White:  
   * There is no split PB time available (dash symbol) or..
@@ -253,9 +253,9 @@ The combination of **base directory** and the **design file** is the file path y
 
 If you seek help after following the guide's instructions, you can reach out to me or contact [Team Hitless at Discord](https://discord.gg/4E7cSK7).
 There are dozens of runners that - I am sure - are willing to help you.
-Happend multiple times already, so at this point to all the helpers: **Thank you all for your help, I appreciate that!**
+Happened multiple times already, so at this point to all the helpers: **Thank you all for your help, I appreciate that!**
 
-If you reach out to me, please be patient as I do this in my freetime and only when I am in the mood improving the software.
+If you reach out to me, please be patient as I do this in my free time and only when I am in the mood improving the software.
 Moreover I cannot guarantee to find a fix but I do my best.
 
   
