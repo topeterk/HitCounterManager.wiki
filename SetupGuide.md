@@ -161,23 +161,23 @@ There are three methods that are supported by the application, each has its pros
 
 Here are some more details if your are interested in:  
 * System hotkey registration
-  * This is a _synchronous_ method as it uses the **RegisterHotKey** (Windows API)
-  * Only when Windows detects a hotkey, a notification to the application is sent, therefore the performance impact is at its minimum
-  * Downside: It may happen that an applications can "eat" the keys presses and therefore no notification will be sent
-  * Also the privilege must at least on the same level that Windows sends a notification.
-    This means that if you run the game as administration you most likely have to run the HitCounterManager as administrator, too.
+  * This is a _synchronous_ method as it uses the **RegisterHotKey** function (Windows API).
+  * Only when Windows detects a hotkey, a notification to the application is sent, therefore the performance impact is at its minimum.
+  * The privilege level must at least be on the same level as the application that is sending the notification.
+    This means if you run the game as administratior you most likely have to run the HitCounterManager as administrator, too.
+  * Downside: It may happen that an applications can "eat" the keys presses and therefore no notification will be sent.
 * Polling keyboard keys
-  * This is a _asynchronous_ method as it periodically checks the keyboard key presses using the **GetAsyncKeyState** (Windows API)
-  * This means the application has to check around every 20 milliseconds all the relevant keys. This brings a slight performance drawback
-  * This method checks a key directly, so another application cannot interfere a hotkey detection
+  * This is an _asynchronous_ method as it periodically checks the keyboard key presses using the **GetAsyncKeyState** function (Windows API).
+  * This means the application has to check all the relevant keys in around every 20 milliseconds. This brings a slight performance drawback.
+  * This method checks a key directly, so another application cannot interfere a hotkey detection.
   * Downside: Very short software generated hotkey events may be missed due to the polling interval.
 * Low level keyboard hook
-  * This is a _synchronous_ method as it uses the WH_KEYBOARD_LL hook via **SetWindowsHookEx** (Windows API)
+  * This is a _synchronous_ method as it uses the WH_KEYBOARD_LL hook via **SetWindowsHookEx** function (Windows API).
+  * Even a software generated key that is set and released at the same time (yes, at the exact same time due to message buffering) can be detected this way.
   * Downside: Windows will notify the application for every single key state change, which brings a slight performance impact.
-    But more importantly this detection is based on a global hook chain, so before the key press reaches the actual game, the key is processed by the HitCounterManager.
-    Therefore you will get an **input lag of probably a few nano seconds** (depending on the processor) for all connected **keyboards**.
+    But more importantly this detection is based on a global hook chain, so before the key press reaches the actual game, the key will also be processed by the HitCounterManager.
+    Therefore you will get an **input lag of probably a few nano seconds** (depending on the processor).
     This is why Microsoft stated that this method should be used for debugging but not for productive environments.
-  * A software generated key that is set and released at the same time (yes, at the exact same time due to message buffering) can be detected this way
 
 If you have trouble getting hotkeys working...  
 * try a different method to get the hot keys working if any of the available methods work.
