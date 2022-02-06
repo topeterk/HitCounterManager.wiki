@@ -34,7 +34,7 @@ However, the _Undo hit (boss)_, _Undo hit (way)_ and _Prev split_ are available 
 
 The method for the hotkey can be chosen as well.
 Keep in mind that **changing the method requires a restart of the application**.  
-There are different modes available that are explained in detail at the **FAQ [here](SetupGuide#My-hot-keys-are-not-always-working)**.
+There are different modes available that are explained in detail at the **FAQ [here](SetupGuide#My-hotkeys-are-not-always-working)**.
 It also has some **troubleshooting** in case you have issues with the hotkeys.
 
 ### Style
